@@ -1,9 +1,9 @@
 class Pikap < Formula
   desc "Terminal remote for Spotify and YouTube Music: cover art, synced lyrics"
   homepage "https://github.com/ozangencer/pikap"
-  url "https://github.com/ozangencer/pikap/releases/download/v0.2.6/pikap-v0.2.6-macos.tar.gz"
-  version "0.2.6"
-  sha256 "a0ab053333ff56add0749ec17c2815bc3dc6e969fdf3517e830c5a4274322e89"
+  url "https://github.com/ozangencer/pikap/releases/download/v0.2.7/pikap-v0.2.7-macos.tar.gz"
+  version "0.2.7"
+  sha256 "bd5f4e05553e5bfb662b8b6ddb583dbee7f98f80277f6cfca656868765e596cb"
   license "MIT"
 
   depends_on :macos
